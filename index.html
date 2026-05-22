@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Wedding Invitation</title>
+
+  <meta name="description" content="Luxury bilingual wedding invitation website." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Cormorant+Garamond:wght@300;400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <audio id="bgMusic" loop>
+    <source src="music.mp3" type="audio/mp3" />
+  </audio>
+
+  <!-- INTRO -->
+  <section class="intro" id="intro">
+    <div class="intro-bg"></div>
+    <div class="intro-overlay"></div>
+    <div class="noise"></div>
+
+    <div class="intro-content">
+      <h1 class="intro-script">Wedding Invitation</h1>
+
+      <p class="intro-couple">Elizabeth & Nikoloz</p>
+
+      <div class="intro-line">
+        <span></span>
+        <i>◆</i>
+        <span></span>
+      </div>
+
+      <p class="intro-date">12 September 2027</p>
+
+      <div class="intro-lang">
+        <button class="lang-btn" data-lang="en">EN</button>
+        <span></span>
+        <button class="lang-btn" data-lang="ka">GE</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- MUSIC -->
+  <button class="music-btn" id="musicBtn" aria-label="Play music">
+    <span>♫</span>
+  </button>
+
+  <main class="site" id="site">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-shade"></div>
+
+      <div class="hero-content reveal">
+        <h2 class="hero-names">
+          <span data-ka="ელიზაბედი" data-en="Elizabeth">ელიზაბედი</span>
+          <em>&</em>
+          <span data-ka="ნიკოლოზი" data-en="Nikoloz">ნიკოლოზი</span>
+        </h2>
+
+        <p class="hero-date"
+           data-ka="12 სექტემბერი, 2027"
+           data-en="September 12th, 2027">
+          12 სექტემბერი, 2027
+        </p>
+
+        <div class="hero-line">
+          <span></span>
+          <i>◆</i>
+          <span></span>
+        </div>
+      </div>
+
+      <div class="scroll-indicator">
+        <span></span>
+      </div>
+    </section>
+
+    <!-- WARM INVITATION -->
+    <section class="warm section-pad">
+      <div class="warm-card reveal">
+        <h2 data-ka="გულთბილი მოსაწვევი" data-en="A Warm Invitation">
+          გულთბილი მოსაწვევი
+        </h2>
+
+        <p data-ka="ძვირფასო მეგობრებო და ოჯახის წევრებო,
+
+ცხოვრებაში არსებობს მომენტები,
+რომელთა საყვარელ ადამიანებთან გაზიარება
+ყველაზე მეტად გვსურს.
+
+სწორედ ასეთი განსაკუთრებული მომენტია
+12 სექტემბერი —
+ჩვენი ქორწილი,
+რომელიც ჩვენი ცხოვრების
+ერთ-ერთ ყველაზე ლამაზ მოგონებად დარჩება.
+
+დიდი სიყვარულით გეპატიჟებით
+ამ მნიშვნელოვანი საღამოს
+ჩვენთან ერთად აღსანიშნავად.
+"
+           data-en="Dear friends and family,
+
+There are moments in life
+that we wish to share most deeply
+with the people we love.
+
+For us, September 12th
+is one of those special moments —
+our wedding,
+which will forever remain
+one of the most beautiful memories of our lives.
+
+With great love and joy,
+we invite you to celebrate
+this meaningful evening together with us.
+">
+          გვინდა ეს დღე თქვენთან ერთად გავიზიაროთ — მშვიდად, ლამაზად და სიყვარულით.
+        </p>
+      </div>
+    </section>
+
+    <!-- STORY -->
+    <section class="story section-pad">
+      <div class="story-media reveal"></div>
+
+      <div class="story-copy reveal">
+        <h2 data-ka="ყველაფერი აქ დაიწყო" data-en="Where It All Began">
+          ყველაფერი აქ დაიწყო
+        </h2>
+
+        <p data-ka="ზოგი დღე უბრალოდ არ გადის — ის რჩება. ჩვენთვის ეს დღე სწორედ ასეთია."
+           data-en="Some days do not simply pass — they stay. For us, this is one of those days.">
+          ზოგი დღე უბრალოდ არ გადის — ის რჩება. ჩვენთვის ეს დღე სწორედ ასეთია.
+        </p>
+      </div>
+    </section>
+
+    <!-- DETAILS -->
+    <section class="details section-pad">
+      <div class="section-head reveal">
+        <h2 data-ka="ქორწილის დეტალები" data-en="Wedding Details">
+          ქორწილის დეტალები
+        </h2>
+      </div>
+
+      <div class="details-grid">
+
+        <article class="detail-card reveal">
+          
+          <h3 data-ka="ჯვრისწერა" data-en="Wedding Ceremony">ჯვრისწერა</h3>
+          <p class="detail-time" data-ka="17:00" data-en="5:00 PM">17:00</p>
+
+          <a class="map-link" href="https://maps.google.com" target="_blank"
+             data-ka="ლოკაციის ნახვა"
+             data-en="View Location">
+            ლოკაციის ნახვა
+          </a>
+        </article>
+
+        <article class="detail-card reveal">
+          
+          <h3 data-ka="ვახშამი" data-en="Dinner">ვახშამი</h3>
+          <p class="detail-time" data-ka="19:00" data-en="7:00 PM">19:00</p>
+
+          <a class="map-link" href="https://maps.google.com" target="_blank"
+             data-ka="ლოკაციის ნახვა"
+             data-en="View Location">
+            ლოკაციის ნახვა
+          </a>
+        </article>
+
+        <article class="detail-card dress-card reveal">
+          <h3 data-ka="დრესკოდი" data-en="Dress Code">დრესკოდი</h3>
+
+          <div class="dress-colors" aria-label="Dress code colors">
+            <span class="color black"></span>
+            <span class="color ivory"></span>
+            <span class="color olive"></span>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- TIMELINE -->
+    <section class="timeline section-pad">
+      <div class="section-head reveal">
+        <h2 data-ka="დღის განრიგი" data-en="The Day">
+          დღის განრიგი
+        </h2>
+      </div>
+
+      <div class="timeline-list reveal">
+        <div>
+          <span>17:00</span>
+          <p data-ka="ჯვრისწერა" data-en="Ceremony">ჯვრისწერა</p>
+        </div>
+
+        <div>
+          <span>18:30</span>
+          <p data-ka="სტუმრების მიღება" data-en="Guest Welcome">სტუმრების მიღება</p>
+        </div>
+
+        <div>
+          <span>19:00</span>
+          <p data-ka="ვახშამი" data-en="Dinner">ვახშამი</p>
+        </div>
+
+        <div>
+          <span>21:00</span>
+          <p data-ka="ცეკვა და მუსიკა" data-en="Music & Dancing">ცეკვა და მუსიკა</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- RSVP -->
+    <section class="rsvp section-pad">
+      <div class="rsvp-panel reveal">
+        <h2 data-ka="დაგვიდასტურეთ დასწრება" data-en="Kindly Reply">
+          დაგვიდასტურეთ დასწრება
+        </h2>
+
+        <p class="rsvp-note"
+           data-ka="გთხოვთ, დაგვიდასტუროთ დასწრება ღონისძიებამდე."
+           data-en="Please confirm your attendance before the event.">
+          გთხოვთ, დაგვიდასტუროთ დასწრება ღონისძიებამდე.
+        </p>
+
+        <form id="rsvpForm">
+          <input id="nameInput" type="text" placeholder="სახელი და გვარი" required />
+
+          <select id="statusSelect">
+            <option data-ka="დავესწრები" data-en="I will attend">დავესწრები</option>
+            <option data-ka="ვერ დავესწრები" data-en="I can’t attend">ვერ დავესწრები</option>
+          </select>
+
+          <input id="guestInput" type="number" min="1" max="5" placeholder="სტუმრების რაოდენობა" />
+
+          <button type="submit" id="submitBtn" data-ka="გაგზავნა" data-en="Send Reply">
+            გაგზავნა
+          </button>
+        </form>
+
+        <p class="success" id="successMsg"
+           data-ka="მადლობა, პასუხი მიღებულია ♡"
+           data-en="Thank you, your reply has been received ♡">
+          მადლობა, პასუხი მიღებულია ♡
+        </p>
+      </div>
+    </section>
+
+  <footer class="footer">
+  
+
+  <span class="footer-text">
+    <span
+      data-ka="აპლიკაციის შემქმნელია"
+      data-en="App created by">
+      აპლიკაციის შემქმნელია
+    </span>
+
+    <a href="https://www.instagram.com/YOUR_INSTAGRAM_USERNAME/"
+       target="_blank"
+       rel="noopener noreferrer">
+      Invité
+    </a>
+
+   
+  </span>
+</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
